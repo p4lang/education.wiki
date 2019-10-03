@@ -28,4 +28,4 @@ List of P4 Education Workgroup meeting notes:
 
 [May 14, 2018](https://github.com/p4lang/education/wiki/05-14-2018-Meeting-Notes)
 
-[May 20, 2018](https://github.com/p4lang/education/wiki/05-20-2018-Meeting-Notes)
+[May 20, 2019](https://github.com/p4lang/education/wiki/05-20-2019-Meeting-Notes)
