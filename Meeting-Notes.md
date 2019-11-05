@@ -6,6 +6,10 @@ Information is advertised on  P4 education mailing list and on the [P4 workgroup
 
 List of P4 Education Workgroup meeting notes:
 
+[November 04, 2019](https://github.com/p4lang/education/wiki/11-04-2019-Meeting-Notes)
+
+[October 07, 2019](https://github.com/p4lang/education/wiki/10-07-2019-Meeting-Notes)
+
 [July 1, 2019](https://github.com/p4lang/education/wiki/07-01-2019-Meeting-Notes)
 
 [June 3, 2019](https://github.com/p4lang/education/wiki/06-03-2019-Meeting-Notes)
@@ -28,4 +32,3 @@ List of P4 Education Workgroup meeting notes:
 
 [May 14, 2018](https://github.com/p4lang/education/wiki/05-14-2018-Meeting-Notes)
 
-[May 20, 2019](https://github.com/p4lang/education/wiki/05-20-2019-Meeting-Notes)
