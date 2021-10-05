@@ -12,7 +12,7 @@ TBD, nothing at the moment
 
 **Aims of the course:** High-performance network system design. Students will work in teams of two to build a fully functioning Internet router. Students will design the control plane in Python on a linux host and will design the data plane in the P4 language on the NetFPGA SUME 4 x 10GE switch. For the midterm milestone, teams must demonstrate that their routers can interoperate with the other teams by building a small topology utilizing everyone's router. In the final 3-4 weeks of the class, teams will participate in an open-ended design challenge.
 
-**Target audience and prerequisites:** Graduate and advanced undergraduate students that are interested in obtaining practical, hands-on experience. Prerequisites: (1) Experience with Python, (2) At least one member in each group should have a strong understanding of static router functionality, e.g. completed [Lab 3](http://web.stanford.edu/class/cs144/assignments/router/assignment.html) of CS144 at Stanford
+**Target audience and prerequisites:** Graduate and advanced undergraduate students that are interested in obtaining practical, hands-on experience. Prerequisites: (1) Experience with Python, (2) At least one member in each group should have a strong understanding of static router functionality.
 
 **Length of the course:** 10 Weeks
 
@@ -40,7 +40,7 @@ TBD, nothing at the moment
 
 **Relation to P4:** Practical work (i.e. project) using P4-NetFPGA.
 
-**Website:** [http://www.cl.cam.ac.uk/teaching/current/P51](http://www.cl.cam.ac.uk/teaching/current/P51)
+**Website:** [http://www.cl.cam.ac.uk/teaching/current/P51](http://www.cl.cam.ac.uk/teaching/1920/P51)
 
 **Available material:** All the course's materials are available [on the course website](http://www.cl.cam.ac.uk/teaching/current/P51/materials.html).
 
