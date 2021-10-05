@@ -4,7 +4,7 @@
 
 [Online tutorial](https://github.com/p4lang/tutorials)
 
-[Tutorial slides (pdf)](https://github.com/p4lang/tutorials/blob/master/P4_tutorial_labs.pdf)
+[Tutorial slides (pdf)](https://github.com/p4lang/tutorials/blob/master/P4_tutorial.pdf)
 
 ## P4-NetFPGA Tutorials
 
